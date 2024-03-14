@@ -1,0 +1,1 @@
+Please read the wiki thoroughly before creating an Issue or asking questions.
